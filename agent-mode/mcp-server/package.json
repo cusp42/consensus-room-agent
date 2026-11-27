@@ -1,0 +1,24 @@
+{
+  "name": "consensus-room-mcp",
+  "version": "0.1.0",
+  "description": "Consensus Room Agent Mode: an MCP server that lets AI agents run structured multi-perspective debates (role-play sub-agents or several real agents), with a live local viewer and shareable consensus reports.",
+  "type": "module",
+  "bin": {
+    "consensus-room-mcp": "src/server.js"
+  },
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "viewer": "node src/server.js --viewer-only",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  },
+  "license": "UNLICENSED",
+  "author": "CUSP42 Labs"
+}
